@@ -41,14 +41,39 @@ Both charts can be scrolled horizontally and will contain the values of the last
 
 ### Overview screen
 ![Overview](https://github.com/HanSolo/Sugr-Mon/raw/main/screenshots/Overviews.png)
+In this screen you can select an interval of either the last 24 hours, 12 hours, 6 hours or 3 hours.
+Once selected, the values from that interval will be drawn in a line chart. This can give you an idea
+about the values of the selected interval at a glance. Again the x-axis shows the time.
 
 ### Statistics screen
 ![Statistics1](https://github.com/HanSolo/Sugr-Mon/raw/main/screenshots/Statistics1.png)
+The statistics screen contains three diagrams, the first one on top shows you the min and max blood
+glucose values for the last 30 days as dots that are vertically connected by a thin line.
+The average blood glucose values of the last 30 days will be shown as a line chart. On top you can 
+see the range of dates that is visualized and the average value for that range.
+
+The second diagram will show you the median (black line) of the last 30 days and also the values in the
+P10-P90 range (lighter blue) and in the P25-P75 range (darker blue).
 
 ![Statistics2](https://github.com/HanSolo/Sugr-Mon/raw/main/screenshots/Statistics2.png)
+The third diagram shows you the percentage of the time you spend in the different ranges. The ranges are:
+- Too High
+- High
+- Acceptable High
+- Normal
+- Acceptable Low
+- Low
+- Too Low
+As mentioned above, some of these ranges can be adjusted in the settgins. The diagram is based on the
+last 30 days. And it will shows in which range you spend the most time during the last 30 days.
 
 ### Widgets
 ![Widgets](https://github.com/HanSolo/Sugr-Mon/raw/main/screenshots/Widgets.png)
+The SugrMon application comes with two different widgets that you can see on the screenshot. Again the
+color of the widget gives you an idea about the blood glucose value.
+<b> Updating widgets is done by iOS and will be in best case happen every 30 minutes</b>
 
 ### Lockscreen widgets
 ![LockscreenWidgets](https://github.com/HanSolo/Sugr-Mon/raw/main/screenshots/LockscreenWidgets.png)
+The application provides two different lockscreen widgets. They both show the blood glucose value and
+the trend and the bigger one also shows the time of the value and the HbA1c.
